@@ -1,0 +1,269 @@
+# 由 merge_downloads.mjs 從 _drafts/*-downloads.yaml 合併產生，請改草稿後重跑，不要手改。
+- id: guide-pdf
+  title: 品牌識別指南（完整版）
+  file: guide/得意中華_品牌識別指南.pdf
+  format: PDF
+  chapter:
+    - overview
+    - logo
+  description: 16:9 共 53 頁，可列印或離線查閱
+  usage: usage/guide-pdf.md
+- id: brand-spec
+  title: 品牌規格（給人和 AI 讀）
+  file: spec/得意中華_品牌規格.md
+  format: MD
+  chapter:
+    - overview
+    - color
+    - typography
+  description: 一頁式規格：標誌、色票、字體、圖形、角色、版式
+  usage: usage/brand-spec.md
+- id: font-zh
+  title: 中文字型：獅尾四季春 JP
+  file: fonts/得意中華_中文字型_獅尾四季春JP.zip
+  format: ZIP
+  chapter:
+    - typography
+  description: Medium、SemiBold、Bold 三個字重 TTF，附 OFL 授權
+  source: 獅尾四季春（max32002/swei-spring），SIL OFL 1.1
+- id: font-en
+  title: 英文字型：Poppins
+  file: fonts/得意中華_英文字型_Poppins.zip
+  format: ZIP
+  chapter:
+    - typography
+  description: Regular、Medium、SemiBold 三個字重 TTF，附 OFL 授權
+  source: Poppins（Google Fonts），SIL OFL 1.1
+- id: logo-vector
+  title: 標誌原檔（印刷用）
+  file: vector/得意中華_標誌_原檔.zip
+  format: ZIP
+  chapter:
+    - logo
+  description: 淺底、深底、單色深紅、單色黑、反白：轉外框 AI（CMYK）、SVG、透明 PNG，另附五款總合 AI；單色三款待品牌端核定
+  usage: usage/logo-vector.md
+- id: logo-light-png
+  title: 標誌（淺底・透明背景）
+  file: identity/得意中華_標誌_淺底_透明.png
+  format: PNG
+  chapter:
+    - logo
+  description: 線上與文件用；印刷向量檔準備中
+  usage: usage/logo-light.md
+- id: logo-red-png
+  title: 標誌（深紅底）
+  file: identity/得意中華_標誌_深紅底.png
+  format: PNG
+  chapter:
+    - logo
+  description: 線上用深紅色塊版本
+  usage: usage/logo-red.md
+- id: layer-vector
+  title: 層層入味 原檔
+  file: vector/得意中華_層層入味_原檔.zip
+  format: ZIP
+  chapter:
+    - graphics
+  description: 轉外框 AI、SVG、透明 PNG；依原圖量測重繪，待品牌端確認
+  usage: usage/graphics-layer.md
+- id: curves-vector
+  title: 暖香繚繞曲線 A／B／C 原檔
+  file: vector/得意中華_暖香繚繞曲線_原檔.zip
+  format: ZIP
+  chapter:
+    - graphics
+  description: 橘底黃線、白底橘線各三款：轉外框 AI、SVG、PNG；待品牌端確認
+  usage: usage/graphics-curves.md
+- id: shapes-vector
+  title: 台味百形 28 款＋圓形 原檔
+  file: vector/得意中華_台味百形_原檔.zip
+  format: ZIP
+  chapter:
+    - graphics
+  description: 29 個造型：轉外框 AI、SVG、PNG；待品牌端確認
+  usage: usage/graphics-shapes.md
+- id: pot-vector
+  title: 一鍋豐盛構圖 6 款 原檔
+  file: vector/得意中華_一鍋豐盛構圖_原檔.zip
+  format: ZIP
+  chapter:
+    - graphics
+  description: 轉外框 AI、SVG、PNG；待品牌端確認
+  usage: usage/graphics-pot.md
+- id: pot-zip
+  title: 一鍋豐盛構圖 7 款（線上用 PNG）
+  file: identity/得意中華_輔助圖形_一鍋豐盛構圖.zip
+  format: ZIP
+  chapter:
+    - graphics
+  description: 1820×864 PNG，含圓形焦點的基本構圖
+  usage: usage/graphics-pot.md
+- id: ip-guide-pdf
+  title: IP 角色使用規範
+  file: pkg/06_角色使用規範手冊與動作情境圖庫/角色使用規範手冊.pdf
+  format: PDF
+  chapter:
+    - ip-characters
+    - ip-story
+    - ip-views
+    - ip-rules
+  description: 角色設定、舞台與情境、標準圖檔、應用範疇與共通準則；審稿依據
+  source: 交付 06 角色使用規範手冊.pdf（44 頁）
+- id: ip-flat-master-ai
+  title: IP 三角色平面定稿（轉外框）
+  file: pkg/05_IP三角色定稿與立體三視圖/IP三角色平面定稿.ai
+  format: AI
+  chapter:
+    - ip-views
+    - ip-characters
+  description: 三角色獨立分層向量檔，平面應用的重製依據；檔內無文字，已是轉外框版
+  usage: usage/ip-flat-master.md
+  source: 交付 05 IP三角色平面定稿.ai
+- id: pack-artwork-ai
+  title: 五款包裝完稿（可編輯）
+  file: pkg/09_五款包裝完稿與禮盒設計/完稿AI/得意好食光_五款包裝_可編輯.ai
+  pair: pkg/09_五款包裝完稿與禮盒設計/完稿AI/得意好食光_五款包裝_轉外框.ai
+  format: AI
+  chapter:
+    - packaging
+  description: 好湯、好魚、好蔬、好蛋白、好粥五款包裝印刷完稿，一款一個工作區域；改稿用可編輯檔，送印用轉外框檔
+  usage: usage/pack-artwork-ai.md
+  source: 交付 09 完稿AI
+- id: pack-dieline-soup
+  title: 刀模展開圖（好湯｜四神排骨湯）
+  file: pkg/09_五款包裝完稿與禮盒設計/刀模PNG/好湯.png
+  format: PNG
+  chapter:
+    - packaging
+  description: 上蓋、正面、背面與兩側的展開預覽，看版面用，不能直接印刷
+  usage: usage/pack-dieline-soup.md
+  source: 交付 09 刀模PNG
+- id: pack-dieline-fish
+  title: 刀模展開圖（好魚｜秋刀魚）
+  file: pkg/09_五款包裝完稿與禮盒設計/刀模PNG/好魚.png
+  format: PNG
+  chapter:
+    - packaging
+  description: 上蓋、正面、背面與兩側的展開預覽，看版面用，不能直接印刷
+  usage: usage/pack-dieline-fish.md
+  source: 交付 09 刀模PNG
+- id: pack-dieline-veg
+  title: 刀模展開圖（好蔬｜蒸地瓜）
+  file: pkg/09_五款包裝完稿與禮盒設計/刀模PNG/好蔬.png
+  format: PNG
+  chapter:
+    - packaging
+  description: 上蓋、正面、背面與兩側的展開預覽，看版面用，不能直接印刷
+  usage: usage/pack-dieline-veg.md
+  source: 交付 09 刀模PNG
+- id: pack-dieline-protein
+  title: 刀模展開圖（好蛋白｜原味豆干）
+  file: pkg/09_五款包裝完稿與禮盒設計/刀模PNG/好蛋白.png
+  format: PNG
+  chapter:
+    - packaging
+  description: 上蓋、正面、背面與兩側的展開預覽，看版面用，不能直接印刷
+  usage: usage/pack-dieline-protein.md
+  source: 交付 09 刀模PNG
+- id: pack-dieline-congee
+  title: 刀模展開圖（好粥｜鰹魚粥）
+  file: pkg/09_五款包裝完稿與禮盒設計/刀模PNG/好粥.png
+  format: PNG
+  chapter:
+    - packaging
+  description: 上蓋、正面、背面與兩側的展開預覽，看版面用，不能直接印刷
+  usage: usage/pack-dieline-congee.md
+  source: 交付 09 刀模PNG
+- id: pack-overview
+  title: 五款包裝總覽
+  file: pkg/09_五款包裝完稿與禮盒設計/五款總覽.png
+  format: PNG
+  chapter:
+    - packaging
+    - products
+  description: 五款展開圖、背面、正面排在同一張，核對版面一致與介紹系列用
+  usage: usage/pack-overview.md
+  source: 交付 09 五款總覽.png
+- id: pack-mockups
+  title: 盒型模擬圖（五款 × 4 角度）
+  file: pkg/09_五款包裝完稿與禮盒設計/得意好食光_盒型模擬圖.zip
+  format: ZIP
+  chapter:
+    - packaging
+    - products
+  description: 每款正面、背面、正面＋右側、背面＋左側四張，電商、型錄、簡報用
+  usage: usage/pack-mockups.md
+  source: 交付 09 盒型模擬圖（資料夾，需壓成 ZIP）
+- id: pack-gift-ai
+  title: 禮盒設計完稿（港都好味箱、鐵蛋福滿平安禮）
+  file: pkg/09_五款包裝完稿與禮盒設計/禮盒設計/禮盒設計_A港都好味箱_C鐵蛋福滿平安禮.ai
+  format: AI
+  chapter:
+    - gift-box
+  description: 兩款禮盒各面平面設計與尺寸標註；交付包只有可編輯檔，送印前需另存轉外框版
+  usage: usage/pack-gift-ai.md
+  source: 交付 09 禮盒設計
+- id: pack-architecture
+  title: 得意好食光產品架構圖
+  file: _drafts/得意好食光_產品架構.png
+  format: PNG
+  chapter:
+    - products
+  description: 母品牌、大健康系列與五分類的架構圖，簡報與介紹產品線用
+  usage: usage/pack-architecture.md
+  source: 依交付 07 p3–p4 重新繪製（build_media_pack.py 產生 _drafts/得意好食光_產品架構.png／.svg）
+- id: pack-fig-dieline
+  title: 包裝盒展開尺寸圖
+  file: _drafts/得意好食光_包裝盒展開尺寸圖.svg
+  format: SVG
+  chapter:
+    - packaging
+  description: 五款共用盒型的展開圖與尺寸（mm），實線裁切、紅虛線摺線；看結構與溝通用，不是印刷刀模
+  usage: usage/pack-figs-svg.md
+  source: 依交付 09 刀模PNG 重新繪製
+- id: pack-fig-panels
+  title: 包裝版面分區圖
+  file: _drafts/得意好食光_包裝版面分區圖.svg
+  format: SVG
+  chapter:
+    - packaging
+  description: 正面、背面、兩側的版面分區編號 1–18，對照本頁表格看哪些區塊能換
+  usage: usage/pack-figs-svg.md
+  source: 依交付 09 完稿AI 量測重新繪製
+- id: pack-gift-a-faces
+  title: 禮盒各面平面設計（港都好味箱）
+  file: _drafts/港都好味箱_各面平面設計.png
+  format: PNG
+  chapter:
+    - gift-box
+  description: 上蓋、底面、兩個大面與兩端的平面設計（已去掉尺寸字），AI 指令的參考圖
+  usage: usage/pack-gift-png.md
+  source: 交付 09 禮盒設計 AI 第 1 工作區域（去掉尺寸與說明文字後輸出）
+- id: pack-gift-c-faces
+  title: 禮盒各面平面設計（鐵蛋福滿平安禮）
+  file: _drafts/鐵蛋福滿平安禮_盒身各面平面設計.png
+  format: PNG
+  chapter:
+    - gift-box
+  description: 盒身正面開窗、兩側與背面的平面設計（已去掉尺寸字）
+  usage: usage/pack-gift-png.md
+  source: 交付 09 禮盒設計 AI 第 2 工作區域左側（去掉尺寸與說明文字後輸出）
+- id: pack-gift-c-sleeves
+  title: 紙套與真空袋（鐵蛋福滿平安禮）
+  file: _drafts/鐵蛋福滿平安禮_紙套與真空袋.png
+  format: PNG
+  chapter:
+    - gift-box
+  description: 五款「鐵蛋哥漫遊高雄」紙套與真空袋，做新紙套時的 AI 參考圖
+  usage: usage/pack-gift-png.md
+  source: 交付 09 禮盒設計 AI 第 2 工作區域右側（去掉尺寸與說明文字後輸出）
+- id: pack-gift-figs
+  title: 禮盒尺寸圖（港都好味箱）
+  file: _drafts/港都好味箱_尺寸圖.svg
+  pair: _drafts/鐵蛋福滿平安禮_盒身尺寸圖.svg
+  format: SVG
+  chapter:
+    - gift-box
+  description: 兩款禮盒各面展開與尺寸（cm）；pair 是鐵蛋福滿平安禮盒身尺寸圖
+  usage: usage/pack-figs-svg.md
+  source: 依交付 09 禮盒設計 AI 尺寸標註重新繪製
