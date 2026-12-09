@@ -8,17 +8,19 @@ h1{font-size:22px;font-weight:600;margin:18px 0 4px}p{margin:0 0 20px;font-size:
 label{display:block;font-size:13px;color:#5d5d5d;margin:14px 0 6px}input{width:100%;height:44px;padding:0 14px;border:1px solid #767676;border-radius:12px;font:inherit;font-size:15px}
 input:focus{outline:none;border-color:#171717;box-shadow:0 0 0 3px rgba(23,23,23,.12)}
 button{margin-top:22px;width:100%;height:44px;border:0;border-radius:9999px;background:#171717;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}button:disabled{opacity:.5}
+label.show{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px}label.show input{width:auto;height:auto}
 .err{color:#b42318;font-size:13px;min-height:18px;margin-top:10px}.foot{margin-top:18px;font-size:12px;color:#5d5d5d;display:flex;align-items:center;gap:8px}.foot img{height:14px}
 </style></head><body>
 <form id="f" hidden><img src="/brand-manual-preview/aitom-logo.svg" alt="AiTOM" height="18"><h1>得意中華品牌手冊</h1><p>請輸入帳號與密碼</p>
 <label for="u">帳號</label><input id="u" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" required>
 <label for="p">密碼</label><input id="p" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required>
-<button id="b">登入</button><div class="err" id="e"></div><div class="foot">© 源點人工智慧科技股份有限公司</div></form>
+<label class="show"><input type="checkbox" id="sp"> 顯示密碼</label><button id="b">登入</button><div class="err" id="e"></div><div class="foot">© 源點人工智慧科技股份有限公司</div></form>
 <script>
-const P={"s":"igUAcS000U4XygH1hlVvtQ==","i":250000,"iv":"PLOaiPdE+4r7XPC+","c":"BXoZgkaUAeR9FUZv70lLWHCy/VRDUwd0EKSNuujTlK+OKWchkb8LMLog6dr2mX4kqu36QxfPDP2aOSgTnOgrK+F/WLaSHcW9mkNRlEJkeJJNngQ330QizW0TaG/ckN6ePZKfVPc9UenHxh4nEq4EsCtWLUFXDpYeEMTHY2QW9znCE7zvgVYavQkR3UhSs8r6ZZ7Xp4Yps19w7Mgh6q7I555V9G9awEO+zngLAg=="},K='bm-pages-key',d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),en=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+const P={"s":"igUAcS000U4XygH1hlVvtQ==","i":250000,"iv":"uVQRmV431d9r5BF9","c":"ImolydsKgHykailC3u4yiGe9yw/k+5T/EIM+2l1jcW4yH+7xWIu6gabr3Lo+xdLMZCQ8uQjUSUiYfu1xZWPHu4tToQ/2Pac60nLIazkNVHSCOSUP/C3SAuy+Lzd9bOdkCOSyg9ANiLPPJaqEHokaiOuzqaCWkkbvXe+UupJN1pnRS/8iKbuvBHz4CP12+2fzFmyr5092pm4ozB7aVqGzFGc1WXwGV9YO0P/t+Q=="},K='bm-pages-key',N=v=>v.normalize('NFKC').toLowerCase().replace(/\s+/g,''),d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),en=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
 async function show(raw){const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d(P.iv)},k,d(P.c)));document.open();document.write(h);document.close();if(location.hash)setTimeout(()=>{const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));t&&t.scrollIntoView()},50)}
 (async()=>{const s=localStorage.getItem(K);if(s){try{await show(d(s));return}catch(e){localStorage.removeItem(K)}}document.getElementById('f').hidden=false;document.getElementById('u').focus()})();
+document.getElementById('sp').addEventListener('change',ev=>{document.getElementById('p').type=ev.target.checked?'text':'password'});
 document.getElementById('f').addEventListener('submit',async ev=>{ev.preventDefault();const b=document.getElementById('b'),e=document.getElementById('e');b.disabled=true;e.textContent='';
-try{const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('u').value.trim().toLowerCase()+'\n'+document.getElementById('p').value.trim()),'PBKDF2',false,['deriveBits']);
+try{const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(N(document.getElementById('u').value)+'\n'+N(document.getElementById('p').value)),'PBKDF2',false,['deriveBits']);
 const raw=await crypto.subtle.deriveBits({name:'PBKDF2',salt:d(P.s),iterations:P.i,hash:'SHA-256'},m,256);await show(raw);localStorage.setItem(K,en(raw))}catch(x){e.textContent='帳號或密碼不正確';b.disabled=false}});
 </script></body></html>
