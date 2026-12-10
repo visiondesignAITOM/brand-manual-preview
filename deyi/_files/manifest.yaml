@@ -26,6 +26,7 @@
     - typography
   description: Medium、SemiBold、Bold 三個字重 TTF，附 OFL 授權
   source: 獅尾四季春（max32002/swei-spring），SIL OFL 1.1
+  usage: usage/fonts.md
 - id: font-en
   title: 英文字型：Poppins
   file: fonts/得意中華_英文字型_Poppins.zip
@@ -34,6 +35,7 @@
     - typography
   description: Regular、Medium、SemiBold 三個字重 TTF，附 OFL 授權
   source: Poppins（Google Fonts），SIL OFL 1.1
+  usage: usage/fonts.md
 - id: logo-vector
   title: 標誌原檔（印刷用）
   file: vector/得意中華_標誌_原檔.zip
@@ -48,7 +50,7 @@
   format: PNG
   chapter:
     - logo
-  description: 線上與文件用；印刷向量檔準備中
+  description: 線上與文件用；印刷請用「標誌原檔（印刷用）」
   usage: usage/logo-light.md
 - id: logo-red-png
   title: 標誌（深紅底）
@@ -64,7 +66,7 @@
   format: ZIP
   chapter:
     - graphics
-  description: 轉外框 AI、SVG、透明 PNG；依原圖量測重繪，待品牌端確認
+  description: 轉外框 AI、SVG、透明 PNG；依原圖量測重繪（待品牌端核定）
   usage: usage/graphics-layer.md
 - id: curves-vector
   title: 暖香繚繞曲線 A／B／C 原檔
@@ -72,7 +74,7 @@
   format: ZIP
   chapter:
     - graphics
-  description: 橘底黃線、白底橘線各三款：轉外框 AI、SVG、PNG；待品牌端確認
+  description: 橘底黃線、白底橘線各三款：轉外框 AI、SVG、PNG（待品牌端核定）
   usage: usage/graphics-curves.md
 - id: shapes-vector
   title: 台味百形 28 款＋圓形 原檔
@@ -80,18 +82,18 @@
   format: ZIP
   chapter:
     - graphics
-  description: 29 個造型：轉外框 AI、SVG、PNG；待品牌端確認
+  description: 29 個造型：轉外框 AI、SVG、PNG（待品牌端核定）
   usage: usage/graphics-shapes.md
 - id: pot-vector
-  title: 一鍋豐盛構圖 6 款 原檔
+  title: 一鍋豐盛構圖 6 款變化 原檔
   file: vector/得意中華_一鍋豐盛構圖_原檔.zip
   format: ZIP
   chapter:
     - graphics
-  description: 轉外框 AI、SVG、PNG；待品牌端確認
+  description: 轉外框 AI、SVG、PNG（待品牌端核定）
   usage: usage/graphics-pot.md
 - id: pot-zip
-  title: 一鍋豐盛構圖 7 款（線上用 PNG）
+  title: 一鍋豐盛構圖 基本＋6 款變化（線上用 PNG）
   file: identity/得意中華_輔助圖形_一鍋豐盛構圖.zip
   format: ZIP
   chapter:
@@ -108,6 +110,7 @@
     - ip-views
     - ip-rules
   description: 角色設定、舞台與情境、標準圖檔、應用範疇與共通準則；審稿依據
+  usage: usage/ip-guide-pdf.md
   source: 交付 06 角色使用規範手冊.pdf（44 頁）
 - id: ip-flat-master-ai
   title: IP 三角色平面定稿（轉外框）
@@ -264,6 +267,6 @@
   format: SVG
   chapter:
     - gift-box
-  description: 兩款禮盒各面展開與尺寸（cm）；pair 是鐵蛋福滿平安禮盒身尺寸圖
+  description: 兩款禮盒各面展開與尺寸（cm）；另附鐵蛋福滿平安禮盒身尺寸圖
   usage: usage/pack-figs-svg.md
   source: 依交付 09 禮盒設計 AI 尺寸標註重新繪製
