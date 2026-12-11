@@ -42,7 +42,7 @@
   format: ZIP
   chapter:
     - logo
-  description: 淺底、深底、單色深紅、單色黑、反白：轉外框 AI（CMYK）、SVG、透明 PNG，另附五款總合 AI；單色三款待品牌端核定
+  description: 淺底、深底、單色深紅、單色黑、反白：轉外框 AI（CMYK）、SVG、透明 PNG，另附一個合併五款的 AI；單色三款待品牌端核定
   usage: usage/logo-vector.md
 - id: logo-light-png
   title: 標誌（淺底・透明背景）
@@ -66,7 +66,7 @@
   format: ZIP
   chapter:
     - graphics
-  description: 轉外框 AI、SVG、透明 PNG；依原圖量測重繪（待品牌端核定）
+  description: 轉外框 AI、SVG、透明 PNG；向量版，上下對稱（待品牌端核定）
   usage: usage/graphics-layer.md
 - id: curves-vector
   title: 暖香繚繞曲線 A／B／C 原檔
@@ -119,7 +119,7 @@
   chapter:
     - ip-views
     - ip-characters
-  description: 三角色獨立分層向量檔，平面應用的重製依據；檔內無文字，已是轉外框版
+  description: 三角色獨立分層向量檔，平面應用的製作依據；檔內無文字，已是轉外框版
   usage: usage/ip-flat-master.md
   source: 交付 05 IP三角色平面定稿.ai
 - id: pack-artwork-ai
@@ -199,16 +199,16 @@
   source: 交付 09 盒型模擬圖（資料夾，需壓成 ZIP）
 - id: pack-gift-ai
   title: 禮盒設計完稿（港都好味箱、鐵蛋福滿平安禮）
-  file: pkg/09_五款包裝完稿與禮盒設計/禮盒設計/禮盒設計_A港都好味箱_C鐵蛋福滿平安禮.ai
+  file: pkg/09_五款包裝完稿與禮盒設計/禮盒設計/得意中華_禮盒設計_港都好味箱_鐵蛋福滿平安禮_可編輯.ai
   format: AI
   chapter:
     - gift-box
-  description: 兩款禮盒各面平面設計與尺寸標註；交付包只有可編輯檔，送印前需另存轉外框版
+  description: 兩款禮盒各面平面設計與尺寸標註；目前為可編輯檔，企業確認定稿後另外提供轉外框送印檔
   usage: usage/pack-gift-ai.md
   source: 交付 09 禮盒設計
 - id: pack-architecture
   title: 得意好食光產品架構圖
-  file: _drafts/得意好食光_產品架構.png
+  file: figures/得意好食光_產品架構.png
   format: PNG
   chapter:
     - products
@@ -217,7 +217,7 @@
   source: 依交付 07 p3–p4 重新繪製（build_media_pack.py 產生 _drafts/得意好食光_產品架構.png／.svg）
 - id: pack-fig-dieline
   title: 包裝盒展開尺寸圖
-  file: _drafts/得意好食光_包裝盒展開尺寸圖.svg
+  file: figures/得意好食光_包裝盒展開尺寸圖.svg
   format: SVG
   chapter:
     - packaging
@@ -226,7 +226,7 @@
   source: 依交付 09 刀模PNG 重新繪製
 - id: pack-fig-panels
   title: 包裝版面分區圖
-  file: _drafts/得意好食光_包裝版面分區圖.svg
+  file: figures/得意好食光_包裝版面分區圖.svg
   format: SVG
   chapter:
     - packaging
@@ -235,7 +235,7 @@
   source: 依交付 09 完稿AI 量測重新繪製
 - id: pack-gift-a-faces
   title: 禮盒各面平面設計（港都好味箱）
-  file: _drafts/港都好味箱_各面平面設計.png
+  file: figures/港都好味箱_各面平面設計.png
   format: PNG
   chapter:
     - gift-box
@@ -244,7 +244,7 @@
   source: 交付 09 禮盒設計 AI 第 1 工作區域（去掉尺寸與說明文字後輸出）
 - id: pack-gift-c-faces
   title: 禮盒各面平面設計（鐵蛋福滿平安禮）
-  file: _drafts/鐵蛋福滿平安禮_盒身各面平面設計.png
+  file: figures/鐵蛋福滿平安禮_盒身各面平面設計.png
   format: PNG
   chapter:
     - gift-box
@@ -253,7 +253,7 @@
   source: 交付 09 禮盒設計 AI 第 2 工作區域左側（去掉尺寸與說明文字後輸出）
 - id: pack-gift-c-sleeves
   title: 紙套與真空袋（鐵蛋福滿平安禮）
-  file: _drafts/鐵蛋福滿平安禮_紙套與真空袋.png
+  file: figures/鐵蛋福滿平安禮_紙套與真空袋.png
   format: PNG
   chapter:
     - gift-box
@@ -262,8 +262,8 @@
   source: 交付 09 禮盒設計 AI 第 2 工作區域右側（去掉尺寸與說明文字後輸出）
 - id: pack-gift-figs
   title: 禮盒尺寸圖（港都好味箱）
-  file: _drafts/港都好味箱_尺寸圖.svg
-  pair: _drafts/鐵蛋福滿平安禮_盒身尺寸圖.svg
+  file: figures/港都好味箱_尺寸圖.svg
+  pair: figures/鐵蛋福滿平安禮_盒身尺寸圖.svg
   format: SVG
   chapter:
     - gift-box
