@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鐵蛋哥・互動 3D</title>
+  <link rel="stylesheet" href="./viewer.css">
+  <script defer src="./viewer.js?v=1.1a"></script>
+</head>
+<body>
+  <main class="widget" aria-label="鐵蛋哥 3D 模型">
+    <div class="scene" id="scene" aria-busy="false">
+      <img class="poster" src="./assets/poster.webp" width="768" height="768" alt="鐵蛋哥戴著棕帽和白色墨鏡，穿著黃色鞋子">
+    </div>
+    <div class="controls">
+      <button type="button" id="start" hidden>重新載入 3D</button>
+      <p id="viewer-status" role="status" aria-live="polite"></p>
+      <button type="button" id="reset" hidden>回到正面</button>
+      <noscript><p>請啟用 JavaScript 以旋轉模型。</p></noscript>
+    </div>
+  </main>
+</body>
+</html>
