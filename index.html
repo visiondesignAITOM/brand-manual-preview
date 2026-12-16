@@ -2,22 +2,22 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta http-equiv="Cache-Control" content="no-cache">
 <title>品牌手冊</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f9f9f9;color:#282828;font-family:system-ui,-apple-system,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
-form{width:min(380px,calc(100vw - 40px));background:#fff;border:1px solid #e5e5e5;border-radius:16px;padding:32px 28px}
-h1{font-size:22px;font-weight:600;margin:18px 0 4px}p{margin:0 0 20px;font-size:14px;color:#5d5d5d}
-label{display:block;font-size:13px;color:#5d5d5d;margin:14px 0 6px}input{width:100%;height:44px;padding:0 14px;border:1px solid #767676;border-radius:12px;font:inherit;font-size:15px}
-input:focus{outline:none;border-color:#171717;box-shadow:0 0 0 3px rgba(23,23,23,.12)}
-button{margin-top:22px;width:100%;height:44px;border:0;border-radius:9999px;background:#171717;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}button:disabled{opacity:.5}
-label.show{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px}label.show input{width:auto;height:auto}
-.err{color:#b42318;font-size:13px;min-height:18px;margin-top:10px}.foot{margin-top:18px;font-size:12px;color:#5d5d5d;display:flex;align-items:center;gap:8px}.foot img{height:14px}
-</style></head><body>
+*{box-sizing:border-box}body.bm-gate{margin:0;min-height:100vh;display:grid;place-items:center;background:#f9f9f9;color:#282828;font-family:system-ui,-apple-system,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+#f{width:min(380px,calc(100vw - 40px));background:#fff;border:1px solid #e5e5e5;border-radius:16px;padding:32px 28px}
+#f h1{font-size:22px;font-weight:600;margin:18px 0 4px}#f p{margin:0 0 20px;font-size:14px;color:#5d5d5d}
+#f label{display:block;font-size:13px;color:#5d5d5d;margin:14px 0 6px}#f input{width:100%;height:44px;padding:0 14px;border:1px solid #767676;border-radius:12px;font:inherit;font-size:15px}
+#f input:focus{outline:none;border-color:#171717;box-shadow:0 0 0 3px rgba(23,23,23,.12)}
+#f button{margin-top:22px;width:100%;height:44px;border:0;border-radius:9999px;background:#171717;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}#f button:disabled{opacity:.5}
+#f label.show{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:13px}#f label.show input{width:auto;height:auto}
+.bm-gate .err{color:#b42318;font-size:13px;min-height:18px;margin-top:10px}.bm-gate .foot{margin-top:18px;font-size:12px;color:#5d5d5d;display:flex;align-items:center;gap:8px}.bm-gate .foot img{height:14px}
+</style></head><body class="bm-gate">
 <form id="f" hidden><img src="/brand-manual-preview/aitom-logo.svg" alt="AiTOM" height="18"><h1>得意中華品牌手冊</h1><p>請輸入帳號與密碼</p>
 <label for="u">帳號</label><input id="u" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" required>
 <label for="p">密碼</label><input id="p" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required>
 <label class="show"><input type="checkbox" id="sp"> 顯示密碼</label><button id="b">登入</button><div class="err" id="e"></div><div class="foot">© 源點人工智慧科技股份有限公司</div></form>
 <script>
-const P={"s":"igUAcS000U4XygH1hlVvtQ==","i":250000,"iv":"RatytmOtiBIxkkTZ","c":"SiBWJTopF1MG/6zQ0rJx9hQBxF5KZfzS01fMBb3aGHY/HmorxR3nGhKme2kNv7YRXhQ8HVcYUODwlWUJpNqQ1KhAhcBCSNFRK57I/o7DyhItOWACJEi1VOu0s3epqS0e3FhXQSCaGkMuv/t/vrrZ90/8hHWO1gUU8jv/LLjbOKpouWj7IHMGrzl1NSFTbEq6zGJ+A7FTIulQEhATl7sGstfqWfVxdTVwgPFETw=="},K='bm-pages-key',N=v=>v.normalize('NFKC').toLowerCase().replace(/\s+/g,''),d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),en=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
-async function show(raw){const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d(P.iv)},k,d(P.c)));document.open();document.write(h);document.close();if(location.hash)setTimeout(()=>{const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));t&&t.scrollIntoView()},50)}
+const P={"s":"igUAcS000U4XygH1hlVvtQ==","i":250000,"iv":"LMX8LxTF9wc6C4xa","c":"yy+6VqbsCIvpEkT3Y0JkyVyQ303QQq3PDljIOP7f4QlcG0BE/R+cB5qIvCECgDDPjUAIdlklH6zp/7WUVABRnjItKzxQEbRohtXnkj6cxEJKxYUWPgy/Ird59DE7Uv6FT7Fa8vwzkAOsI2Cpa4AOCt+p2rBSAOnHt6DJJ/UvVjaOvlTbPqUejrJY+kyHLOMtTjyUPVc4P0T5FGKnwx4+hnBYm7PAvq1isE6KAg=="},K='bm-pages-key',N=v=>v.normalize('NFKC').toLowerCase().replace(/\s+/g,''),d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),en=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+async function show(raw){if(document.readyState==='loading')await new Promise(r=>document.addEventListener('DOMContentLoaded',r,{once:true}));const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d(P.iv)},k,d(P.c)));document.open();document.write(h);document.close();if(location.hash)setTimeout(()=>{const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));t&&t.scrollIntoView()},50)}
 (async()=>{const s=localStorage.getItem(K);if(s){try{await show(d(s));return}catch(e){localStorage.removeItem(K)}}document.getElementById('f').hidden=false;document.getElementById('u').focus()})();
 document.getElementById('sp').addEventListener('change',ev=>{document.getElementById('p').type=ev.target.checked?'text':'password'});
 document.getElementById('f').addEventListener('submit',async ev=>{ev.preventDefault();const b=document.getElementById('b'),e=document.getElementById('e');b.disabled=true;e.textContent='';
